@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Tags -->
+    <title>ज्योतिषी पण्डित इशांत शुक्ला - AI ज्योतिषी, पंचांग एवं मंत्र संग्रह</title>
+    <meta name="description" content="अयोध्या में ज्योतिषी पण्डित इशांत शुक्ला जी द्वारा सभी प्रकार की पूजा, विवाह संस्कार, गृह प्रवेश, ज्योतिष परामर्श और वास्तु सेवाएं। AI ज्योतिषी से तुरंत सलाह पाएं और दैनिक पंचांग देखें।">
+    <meta name="keywords" content="pandit ji, ayodhya pandit, online puja, vedic pandit,top pandit ji, jyotish, vastu, kundli, ai astrologer, पंडित जी, अयोध्या पंडित, ऑनलाइन पूजा, ज्योतिष">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:wght@400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #C07A1E; /* Gold */
+            --primary-hover: #A66A1A;
+            --secondary-color: #8C1C13; /* Maroon */
+            --dark-bg: #2D2424; /* Dark Brown/Black */
+            --light-bg: #FFFBF5; /* Light Cream */
+            --text-dark: #3D352E;
+            --text-light: #6B5F55;
+        }
+        body { margin: 0; font-family: 'Inter', sans-serif; background-color: var(--light-bg); color: var(--text-dark); line-height: 1.7; scroll-behavior: smooth; }
+        .font-hindi { font-family: 'Tiro Devanagari Hindi', serif; }
+        .container { width: 90%; max-width: 1100px; margin: 0 auto; }
+        .page { display: none; }
+        .page.active { display: block; }
+        .btn { padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: all 0.3s ease; border: none; cursor: pointer; }
+        .btn-primary { background-color: var(--primary-color); color: white; box-shadow: 0 4px 15px rgba(192, 122, 30, 0.4); }
+        .btn-primary:hover { background-color: var(--primary-hover); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(192, 122, 30, 0.5); }
+        .card { background-color: white; padding: 0; border-radius: 12px; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.07); transition: all 0.4s ease; overflow: hidden; border-top: 4px solid var(--primary-color); }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 20px 30px -10px rgba(0,0,0,0.15); }
+        .card-content { padding: 1.5rem; display: flex; flex-direction: column; height: 100%; box-sizing: border-box; }
+        .section { padding: 5rem 1rem; position: relative; }
+        .section-light { background-color: #FFFCF7; }
+        .section-title { font-size: 2.5rem; font-weight: bold; color: var(--secondary-color); margin-bottom: 1rem; text-align: center; }
+        .section-subtitle { color: var(--text-light); margin-bottom: 4rem; max-width: 600px; margin-left: auto; margin-right: auto; text-align: center; font-size: 1.1rem; }
+        .grid { display: grid; gap: 2rem; }
+        .header { background-color: rgba(255, 251, 245, 0.85); backdrop-filter: blur(10px); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); position: sticky; top: 0; z-index: 50; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; }
+        .logo { font-size: 1.7rem; font-weight: bold; color: var(--text-brand); text-decoration: none; cursor: pointer; }
+        .nav-links { display: none; }
+        .nav-links a, .nav-links button { color: var(--text-dark); text-decoration: none; padding: 0.5rem 1rem; cursor: pointer; font-weight: 500; transition: color 0.3s; background: none; border: none; font-size: 1rem; font-family: 'Inter', sans-serif;}
+        .nav-links a:hover, .nav-links button:hover { color: var(--primary-color); }
+        .nav-btn { display: none; }
+        .mobile-menu-toggle { display: block; background: none; border: none; cursor: pointer; }
+        .icon-bar { display: block; width: 25px; height: 3px; background-color: var(--text-dark); margin: 5px 0; transition: all 0.3s; }
+        .mobile-nav-links { display: none; text-align: center; padding-bottom: 1rem; background-color: rgba(255, 251, 245, 0.98); }
+        .mobile-nav-links a, .mobile-nav-links button { display: block; padding: 0.75rem; text-decoration: none; color: var(--text-dark); cursor: pointer; background: none; border: none; width: 100%; font-size: 1rem; }
+        .mobile-nav-links.show { display: block; }
+        .hero { min-height: 80vh; background-size: cover; background-position: center center; position: relative; color: white; transition: background-image 1s ease-in-out; background-color: var(--dark-bg); display: flex; align-items: center; justify-content: center; }
+        .hero-overlay { background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0.3)); position: absolute; top: 0; left: 0; right: 0; bottom: 0; }
+        .hero-content { position: relative; z-index: 2; text-align: center; }
+        .hero h1 { font-size: 3rem; font-weight: bold; margin-bottom: 1rem; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.25rem; max-width: 600px; margin: 0 auto 2rem auto; text-shadow: 0 1px 5px rgba(0,0,0,0.5); }
+        .services-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+        .service-card { text-align: center; display: flex; flex-direction: column; }
+        .service-icon { font-size: 3.5rem; color: var(--primary-color); line-height: 1; margin-bottom: 1rem; }
+        .card h3 { font-size: 1.3rem; font-weight: bold; color: var(--secondary-color); margin-bottom: 0.5rem; }
+        .service-card .card-content { flex-grow: 1; display: flex; flex-direction: column; }
+        .service-card p { flex-grow: 1; margin-bottom: 1.5rem; }
+        .card-buttons { display: flex; gap: 10px; justify-content: center; margin-top: auto; }
+        .about-container { display: flex; flex-direction: column; gap: 4rem; }
+        .about-card { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; background-color: transparent; box-shadow: none; border: none; }
+        .about-image-wrapper { position: relative; }
+        .about-image { width: 100%; max-width: 350px; border-radius: 12px; box-shadow: 0 15px 30px -10px rgba(0,0,0,0.2); display: block; margin: 0 auto; }
+        .about-text { text-align: center; }
+        .achievements-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .achievement-item { text-align: center; background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 4px solid var(--primary-color); }
+        .achievement-icon { font-size: 3rem; color: var(--primary-color); }
+        .achievement-number { font-size: 3rem; font-weight: 700; color: var(--secondary-color); line-height: 1; }
+        .achievement-text { color: var(--text-light); margin-top: 0.5rem; }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .testimonial-card { border-top-color: var(--secondary-color); }
+        .testimonial-text { font-style: italic; color: var(--text-light); margin-bottom: 1rem; }
+        .testimonial-author { display: flex; align-items: center; }
+        .testimonial-author img { width: 50px; height: 50px; border-radius: 50%; margin-right: 1rem; }
+        .testimonial-author-name { font-weight: bold; color: var(--text-dark); }
+        .blog-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+        .blog-card img { width: 100%; height: 200px; object-fit: cover; }
+        .blog-category { color: var(--primary-color); font-weight: bold; font-size: 0.9rem; margin-bottom: 0.5rem; }
+        .blog-title { font-size: 1.2rem; color: var(--secondary-color); font-weight: bold; margin-bottom: 0.75rem; }
+        .blog-description { color: var(--text-light); font-size: 1rem; flex-grow: 1; }
+        .contact-details-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+        .contact-detail-item { background: white; padding: 2rem; border-radius: 8px; text-align: center; border-top: 4px solid var(--primary-color); }
+        .contact-detail-icon { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem; }
+        .footer { background-color: var(--dark-bg); color: #e5e7eb; padding-top: 4rem; }
+        .social-icons { display: flex; justify-content: center; gap: 2.5rem; margin-bottom: 2rem; }
+        .social-icons a { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: #e5e7eb; transition: all 0.3s; }
+        .social-icons a:hover { color: var(--primary-color); transform: scale(1.1); }
+        .social-icon-svg { width: 28px; height: 28px; fill: currentColor; }
+        .social-icon-name { font-size: 0.8rem; margin-top: 0.5rem; }
+        .footer-bottom { border-top: 1px solid #4b5563; margin-top: 2rem; padding: 1.5rem; text-align: center; color: #9ca3af; }
+        #loading-spinner { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #fff; display: flex; justify-content: center; align-items: center; flex-direction: column; z-index: 1001; transition: opacity 0.5s; }
+        .spinner { border: 8px solid #f3f3f3; border-top: 8px solid var(--primary-color); border-radius: 50%; width: 60px; height: 60px; animation: spin 1s linear infinite; }
+        .gemini-btn { background-color: var(--secondary-color); color: white; font-size: 0.9rem; padding: 0.5rem 1rem; }
+        .gemini-btn:hover { background-color: var(--primary-color); }
+        .modal { display: none; position: fixed; z-index: 1002; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.6); }
+        .modal-content { background-color: #fefefe; margin: 10% auto; padding: 20px; border: 1px solid #888; width: 90%; max-width: 600px; border-radius: 12px; box-shadow: 0 5px 25px rgba(0,0,0,0.3); animation: slide-down 0.5s; }
+        .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 20px; }
+        .modal-header h2 { margin: 0; color: var(--secondary-color); }
+        .close-btn { color: #aaa; font-size: 28px; font-weight: bold; cursor: pointer; }
+        .close-btn:hover, .close-btn:focus { color: black; }
+        #gemini-response { white-space: pre-wrap; line-height: 1.8; color: var(--text-dark); max-height: 60vh; overflow-y: auto; padding-right: 10px; }
+        #gemini-response .spinner { margin: 40px auto; }
+        #chat-modal .modal-content { display: flex; flex-direction: column; height: 70vh; max-height: 600px; }
+        #chat-history { flex-grow: 1; overflow-y: auto; padding: 10px; border: 1px solid #eee; border-radius: 8px; margin-bottom: 15px; display: flex; flex-direction: column; }
+        .chat-message { margin-bottom: 10px; padding: 10px 15px; border-radius: 18px; max-width: 80%; line-height: 1.5; }
+        .user-message { background-color: var(--light-bg); align-self: flex-end; margin-left: auto; border-bottom-right-radius: 4px; }
+        .ai-message { background-color: #f1f1f1; align-self: flex-start; border-bottom-left-radius: 4px; }
+        #chat-input-container { display: flex; gap: 10px; }
+        #chat-input { flex-grow: 1; padding: 10px 15px; border: 1px solid #ccc; border-radius: 20px; }
+        #chat-send-btn { background-color: var(--secondary-color); color: white; border-radius: 50%; width: 45px; height: 45px; font-size: 1.2rem; padding: 0; flex-shrink: 0; }
+        .floating-btn { position: fixed; bottom: 20px; right: 20px; width: 60px; height: 60px; background-color: var(--secondary-color); color: white; border-radius: 50%; border: none; box-shadow: 0 4px 15px rgba(0,0,0,0.2); font-size: 1.8rem; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 1000; transition: all 0.3s ease; }
+        .floating-btn:hover { background-color: var(--primary-color); transform: scale(1.1); }
+        
+        /* Styles for Panchang and Festivals */
+        .date-selector-container { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .date-selector-container input[type="date"] { border: 2px solid var(--primary-color); padding: 0.5rem; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 1rem; }
+        .date-selector-container button { background-color: var(--secondary-color); color: white; padding: 0.6rem 1.2rem; border-radius: 8px; }
+        .panchang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.5rem; background-color: white; padding: 2rem; border-radius: 12px; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.07); border-left: 5px solid var(--primary-color); }
+        .panchang-item { text-align: center; }
+        .panchang-item .label { font-weight: 600; color: var(--secondary-color); font-size: 1.1rem; }
+        .panchang-item .value { color: var(--text-light); font-size: 1rem; }
+        .festivals-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .festival-card { background-color: #FFFCF7; border-radius: 12px; padding: 1.5rem; text-align: center; border: 1px solid #eee; transition: all 0.3s ease; border-top: 4px solid var(--secondary-color); }
+        .festival-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px -10px rgba(0,0,0,0.1); }
+        .festival-date { background-color: var(--secondary-color); color: white; padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600; display: inline-block; margin-bottom: 1rem; }
+        .festival-name { font-size: 1.4rem; font-weight: bold; color: var(--secondary-color); }
+
+        /* Styles for Mantra & Gallery */
+        .mantra-accordion .accordion-item { background-color: white; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 4px solid var(--primary-color); }
+        .accordion-header { padding: 1rem 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 1.3rem; font-weight: 600; color: var(--secondary-color); }
+        .accordion-header::after { content: '+'; font-size: 2rem; transition: transform 0.3s ease; }
+        .accordion-item.active .accordion-header::after { transform: rotate(45deg); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out, padding 0.4s ease; padding: 0 1.5rem; }
+        .accordion-content p { white-space: pre-wrap; line-height: 2; color: var(--text-dark); }
+        .accordion-item.active .accordion-content { max-height: 1000px; padding: 1rem 1.5rem; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+        .gallery-item img { width: 100%; height: 250px; object-fit: cover; border-radius: 12px; cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .gallery-item img:hover { transform: scale(1.05); box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+        #lightbox { position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.85); display: none; justify-content: center; align-items: center; }
+        #lightbox.active { display: flex; }
+        #lightbox img { max-width: 90%; max-height: 80%; border-radius: 8px; }
+        #lightbox .close-lightbox { position: absolute; top: 20px; right: 30px; color: white; font-size: 40px; font-weight: bold; cursor: pointer; }
+
+        @keyframes slide-down { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        @media (min-width: 768px) {
+            .mobile-menu-toggle { display: none; }
+            .nav-links, .nav-btn { display: flex; align-items: center; }
+            .hero h1 { font-size: 4rem; }
+            .about-card { grid-template-columns: 300px 1fr; gap: 3rem; text-align: left; }
+            .about-card.reverse { grid-template-columns: 1fr 300px; }
+            .about-card.reverse .about-image-wrapper { grid-column: 2; }
+            .about-card.reverse .about-text { grid-column: 1; grid-row: 1; }
+            .about-image { max-width: 100%; }
+            .contact-details-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loading-spinner"><div class="spinner"></div></div>
+
+    <div id="app-root" style="display:none;">
+        <div id="website-view" class="page active">
+            <header class="header">
+                <nav class="navbar container">
+                    <a href="#home" class="logo font-hindi nav-link">ज्योतिषी पण्डित इशांत शुक्ला </a>
+                    <div class="nav-links">
+                        <a href="#home" class="nav-link">होम</a>
+                        <a href="#panchang" class="nav-link">पंचांग</a>
+                        <a href="#services" class="nav-link">सेवाएँ</a>
+                        <a href="#mantra-aarti" class="nav-link">मंत्र संग्रह</a>
+                        <a href="#gallery" class="nav-link">गैलरी</a>
+                        <a href="#festivals" class="nav-link">त्योहार</a>
+                        <a href="#contact-details" class="nav-link">संपर्क</a>
+                        <button id="ai-astrologer-btn" class="btn gemini-btn" style="margin-left: 10px;">AI ज्योतिषी ✨</button>
+                    </div>
+                    <a href="https://wa.me/919773419941" target="_blank" class="btn btn-primary nav-btn">अभी बुक करें</a>
+                    <button id="mobile-menu-button" class="mobile-menu-toggle"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+                </nav>
+                <div id="mobile-menu" class="mobile-nav-links">
+                    <a href="#home" class="nav-link">होम</a>
+                    <a href="#panchang" class="nav-link">पंचांग</a>
+                    <a href="#services" class="nav-link">सेवाएँ</a>
+                    <a href="#mantra-aarti" class="nav-link">मंत्र संग्रह</a>
+                    <a href="#gallery" class="nav-link">गैलरी</a>
+                    <a href="#festivals" class="nav-link">त्योहार</a>
+                    <a href="#contact-details" class="nav-link">संपर्क</a>
+                    <button id="ai-astrologer-btn-mobile" class="btn gemini-btn" style="margin: 10px auto;">AI ज्योतिषी ✨</button>
+                </div>
+            </header>
+            <main id="page-content">
+                <section id="hero-section" class="hero"></section>
+                <section id="panchang" class="section section-light reveal"><div class="container"><h2 class="section-title font-hindi">पंचांग देखें</h2><div class="date-selector-container"><input type="date" id="panchang-date-picker"><button id="panchang-today-btn" class="btn">आज</button></div><div id="panchang-container" class="panchang-grid"><div class="spinner"></div></div></div></section>
+                <section id="services" class="section reveal"><div class="container"><h2 class="section-title font-hindi">हमारी प्रमुख सेवाएँ</h2><div class="grid services-grid"></div></div></section>
+                <section id="about" class="section reveal"><div class="container"><h2 class="section-title font-hindi">हमारे मार्गदर्शक पंडित</h2><div class="about-container"><div class="card about-card"><div class="about-image-wrapper"><img src="https://i.postimg.cc/ryRtbhdY/Whats-App-Image-2025-08-11-at-2-22-01-AM.jpg=पंडित+जी" alt="ज्योतिषी पण्डित इशांत शुक्ला" class="about-image" onerror="this.onerror=null;this.src='https://placehold.co/400x400/cccccc/FFFFFF?text=Image+Not+Found';"></div><div class="about-text"><h3 class="font-hindi">ज्योतिषी पण्डित इशांत शुक्ला</h3><p>काशी से आचार्य की उपाधि प्राप्त, 25 वर्षों से वैदिक कर्मकांड में सेवारत। विवाह, गृह प्रवेश एवं अन्य सभी प्रकार के अनुष्ठानों में विशेषज्ञ।</p></div></div><div class="card about-card reverse"><div class="about-image-wrapper"><img src="https://i.postimg.cc/MpK6pPWq/Whats-App-Image-2025-08-11-at-7-26-12-AM.jpg=पंडित+जी" alt="ज्योतिषी पण्डित इशांत शुक्ला" class="about-image" onerror="this.onerror=null;this.src='https://placehold.co/400x400/cccccc/FFFFFF?text=Image+Not+Found';"></div><div class="about-text"><h3 class="font-hindi">ज्योतिषी पण्डित इशांत शुक्ला</h3><p>ज्योतिष और वास्तु शास्त्र में 20 वर्षों का अनुभव। कुंडली विश्लेषण, वास्तु दोष निवारण और जीवन की समस्याओं के लिए सटीक ज्योतिषीय उपाय प्रदान करने में निपुण।</p></div></div></div></div></section>
+                <section id="mantra-aarti" class="section section-light reveal"><div class="container"><h2 class="section-title font-hindi">मंत्र एवं आरती संग्रह</h2><div id="mantra-accordion-container" class="mantra-accordion"></div></div></section>
+                <section id="gallery" class="section reveal"><div class="container"><h2 class="section-title font-hindi">हमारी गैलरी</h2><div id="gallery-grid-container" class="gallery-grid"></div></div></section>
+                <section id="achievements" class="section section-light reveal"><div class="container"><h2 class="section-title font-hindi">हमारी उपलब्धियाँ</h2><div class="achievements-grid"><div class="achievement-item"><div class="achievement-icon">🙏</div><span class="achievement-number" data-target="2000">0</span><span>+</span><p class="achievement-text">पूजा संपन्न</p></div><div class="achievement-item"><div class="achievement-icon">📜</div><span class="achievement-number" data-target="100">0</span><span>+</span><p class="achievement-text">प्रकार की पूजा</p></div><div class="achievement-item"><div class="achievement-icon">😊</div><span class="achievement-number" data-target="98">0</span><span>%</span><p class="achievement-text">संतुष्ट यजमान</p></div></div></div></section>
+                <section id="testimonials" class="section reveal"><div class="container"><h2 class="section-title font-hindi">ग्राहक अनुभव</h2><div class="grid testimonials-grid"></div></div></section>
+                <section id="festivals" class="section section-light reveal"><div class="container"><h2 class="section-title font-hindi">आगामी त्योहार</h2><div class="date-selector-container"><p style="margin: 0;">इस तारीख से देखें:</p><input type="date" id="festival-date-picker"><button id="festival-today-btn" class="btn">आज</button></div><div id="festivals-container" class="festivals-grid"><div class="spinner"></div></div></div></section>
+                <section id="blog" class="section reveal"><div class="container"><h2 class="section-title font-hindi">ज्ञान गंगा</h2><div class="grid blog-grid"></div></div></section>
+                <section id="contact-details" class="section section-light reveal"><div class="container"><h2 class="section-title font-hindi">हमसे संपर्क करें</h2><div class="contact-details-grid"></div><a href="https://wa.me/919773419941" target="_blank" class="btn btn-primary" style="font-size: 1.2rem; padding: 1rem 2.5rem; display: table; margin: 2rem auto 0;">💬 WhatsApp पर संदेश भेजें</a></div></section>
+            </main>
+            <footer class="footer"><div class="container"><div class="social-icons"></div><div class="footer-bottom"><p>&copy; 2025 पंडित जी सेवाएं। सर्वाधिकार सुरक्षित।</p></div></div></footer>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="gemini-modal" class="modal"><div class="modal-content"><div class="modal-header"><h2 id="modal-title" class="font-hindi">पूजा विधि</h2><span class="close-btn">&times;</span></div><div id="gemini-response"><div class="spinner"></div></div></div></div>
+    <div id="chat-modal" class="modal"><div class="modal-content"><div class="modal-header"><h2 class="font-hindi">AI ज्योतिषी से पूछें</h2><span class="close-btn">&times;</span></div><div id="chat-history"></div><div id="chat-input-container"><input type="text" id="chat-input" placeholder="अपना प्रश्न यहाँ लिखें..."><button id="chat-send-btn">➤</button></div></div></div>
+    <div id="lightbox" class="modal"><span class="close-lightbox close-btn">&times;</span><img src="" id="lightbox-img" alt="[बड़ी तस्वीर]"></div>
+    <button id="floating-chat-btn" class="floating-btn">✨</button>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const appData = {
+            heroImages: ["https://i.postimg.cc/bvp8VSBG/raj2-jpg.jpg=विवाह+संस्कार", "https://i.postimg.cc/FK2MyhdV/raj9.jpg text=गृह+प्रवेश+पूजा","https://i.postimg.cc/qRVFtQSm/raj7.jpg","https://i.postimg.cc/QNg27GXc/raj10.jpg" ],
+            mantras: [{title: "श्री गणेश मंत्र", content: "ॐ गं गणपतaye नमः॥\n\nवक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कuru मे देव सर्वकार्येषु सर्वदा॥"}, {title: "गायत्री मंत्र", content: "ॐ भूर्भुवः स्वः\nतत्सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि\nधियो यो नः प्रचोदयात्॥"}, {title: "हनुमान चालीसा (आरंभ)", content: "श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥\n\nबुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार।\nबल बुधि बिद्या देहु मोहिं हरहु कलेस बिकार॥"}, {title: "महामृत्युंजय मंत्र", content: "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्‌।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥"}],
+            galleryImages: [{src: "https://i.postimg.cc/bvp8VSBG/raj2-jpg.jpg text=हवन+अनुष्ठान", alt: "हवन अनुष्ठान"}, {src: "https://i.postimg.cc/JnN2jZWR/raj12.jpg text=विवाह+संस्कार", alt: "विवाह संस्कार"}, {src: "https://i.postimg.cc/qRVFtQSm/raj7.jpg text=सत्यनारायण+कथा", alt: "सत्यनारायण कथा"}, {src: "https://i.postimg.cc/3w1hsrst/raj1-jpg.jpg text=गृह+प्रवेश+पूजा", alt: "गृह प्रवेश पूजा"}, {src: "https://i.postimg.cc/QNg27GXc/raj10.jpg text=ज्योतिष+परामर्श", alt: "ज्योतिष परामर्श"}, {src: "https://i.postimg.cc/ryRtbhdY/Whats-App-Image-2025-08-11-at-2-22-01-AM.jpg text=रुद्राभिषेक", alt: "रुद्राभिषेक"},{src: "https://i.postimg.cc/FK2MyhdV/raj9.jpg text=सत्यनारायण+कथा", alt: "सत्यनारायण कथा"}],
+            festivals: [
+                // 2025
+                { name: "रक्षा बंधन", date: "2025-08-19" },
+                { name: "जन्माष्टमी", date: "2025-08-26" },
+                { name: "गणेश चतुर्थी", date: "2025-09-07" },
+                { name: "नवरात्रि प्रारंभ", date: "2025-09-22" },
+                { name: "दशहरा", date: "2025-10-01" },
+                { name: "दिवाली", date: "2025-10-20" },
+                // 2026
+                { name: "मकर संक्रांति", date: "2026-01-14" },
+                { name: "महाशिवरात्रि", date: "2026-02-26" },
+                { name: "होली", date: "2026-03-15" },
+                { name: "रक्षा बंधन", date: "2026-08-28" },
+                { name: "जन्माष्टमी", date: "2026-08-16" },
+                { name: "गणेश चतुर्थी", date: "2026-08-27" },
+                { name: "नवरात्रि प्रारंभ", date: "2026-10-11" },
+                { name: "दशहरा", date: "2026-10-20" },
+                { name: "दिवाली", date: "2026-11-08" },
+                // 2027
+                { name: "मकर संक्रांति", date: "2027-01-14" },
+                { name: "महाशिवरात्रि", date: "2027-02-15" },
+                { name: "होली", date: "2027-03-04" },
+                { name: "रक्षा बंधन", date: "2027-08-17" },
+                { name: "जन्माष्टमी", date: "2027-09-04" },
+                { name: "गणेश चतुर्थी", date: "2027-09-15" },
+                { name: "नवरात्रि प्रारंभ", date: "2027-09-30" },
+                { name: "दशहरा", date: "2027-10-09" },
+                { name: "दिवाली", date: "2027-10-28" },
+                // 2028 - VERIFIED AND CORRECTED
+                { name: "मकर संक्रांति", date: "2028-01-15" },
+                { name: "महाशिवरात्रि", date: "2028-02-25" },
+                { name: "होली", date: "2028-03-14" },
+                { name: "रक्षा बंधन", date: "2028-08-06" },
+                { name: "जन्माष्टमी", date: "2028-08-14" },
+                { name: "गणेश चतुर्थी", date: "2028-08-25" },
+                { name: "नवरात्रि प्रारंभ", date: "2028-10-08" },
+                { name: "दशहरा", date: "2028-10-17" },
+                { name: "दिवाली", date: "2028-11-05" },
+                 // 2029
+                { name: "मकर संक्रांति", date: "2029-01-14" },
+                { name: "महाशिवरात्रि", date: "2029-02-13" },
+                { name: "होली", date: "2029-03-03" },
+                { name: "रक्षा बंधन", date: "2029-08-24" },
+                { name: "जन्माष्टमी", date: "2029-09-02" },
+                { name: "गणेश चतुर्थी", date: "2029-09-13" },
+                { name: "नवरात्रि प्रारंभ", date: "2029-09-28" },
+                { name: "दशहरा", date: "2029-10-07" },
+                { name: "दिवाली", date: "2029-10-26" }
+            ],
+            services: [{id: "s1", icon: "⚭", name: "विवाह संस्कार", description: "वैदिक रीति-रिवाजों के साथ अपने जीवन के सबसे महत्वपूर्ण दिन को यादगार बनाएं।"}, {id: "s2", icon: "🏡", name: "गृह प्रवेश", description: "अपने नए घर में सकारात्मक ऊर्जा और समृद्धि के साथ प्रवेश करें।"}, {id: "s3", icon: "📖", name: "सत्यनारायण कथा", description: "भगवान विष्णु का आशीर्वाद प्राप्त करने के लिए सत्यनारायण कथा का आयोजन करें।"}, {id: "s4", icon: "✨", name: "ज्योतिष परामर्श", description: "कुंडली विश्लेषण और ज्योतिषीय उपायों से अपने भविष्य का मार्गदर्शन प्राप्त करें।"}, {id: "s5", icon: "🏛️", name: "विश्वकर्मा वास्तु शास्त्र", description: "घर और कार्यालय के लिए वास्तु अनुसार उपाय और मार्गदर्शन।"}, {id: "s6", icon: "👶", name: "संतान बाधा निवारण", description: "संतान प्राप्ति में आ रही बाधाओं को दूर करने के लिए विशेष अनुष्ठान।"}, {id: "s7", icon: "💔", name: "विवाहिक जीवन बाधा", description: "विवाहिक जीवन की समस्याओं और क्लेश को दूर करने के लिए अनुष्ठान।"}, {id: "s8", icon: "🕊️", name: "पितृ दोष निवारण", description: "पितरों की शांति और उनके आशीर्वाद प्राप्ति के लिए अनुष्ठान।"}, {id: "s9", icon: "🐍", name: "काल सर्प दोष निवारण", description: "काल सर्प दोष के प्रभाव को कम करने के लिए शास्त्रोक्त पूजा।"}, {id: "s10", icon: "🪐", name: "गुरु चांडाल दोष निवारण", description: "गुरु चांडाल दोष की शांति और शुभ प्रभावों के लिए अनुष्ठान।"}, {id: "s11", icon: "💼", name: "व्यापार समस्या समाधान", description: "व्यापार में आ रही परेशानियों और रुकावटों को दूर करने के उपाय।"}, {id: "s12", icon: "👔", name: "नौकरी समस्या समाधान", description: "नौकरी प्राप्ति या प्रमोशन में आ रही बाधाओं के लिए पूजा।"}, {id: "s13", icon: "⚔️", name: "शत्रु बाधा निवारण", description: "शत्रुओं से सुरक्षा और उनकी बाधाओं से मुक्ति के लिए अनुष्ठान।"}, {id: "s14", icon: "⚖️", name: "कानूनी समस्या समाधान", description: "कोर्ट-कचहरी और कानूनी मामलों में सफलता के लिए अनुष्ठान।"}, {id: "s15", icon: "❤️", name: "प्रेम विवाह समस्या", description: "प्रेम विवाह में आ रही बाधाओं को दूर करने के लिए विशेष पूजा।"}, {id: "s16", icon: "🔥", name: "सभी प्रकार के हवन", description: "घर और वातावरण की शुद्धि के लिए सभी प्रकार के हवन अनुष्ठान।"}, {id: "s17", icon: "🔱", name: "नवचंडी यज्ञ", description: "देवी दुर्गा की कृपा प्राप्त करने और मनोकामना पूर्ति हेतु नवचंडी यज्ञ।"}, {id: "s18", icon: "🕉️", name: "महामृत्युंजय जाप यज्ञ", description: "आरोग्य, आयु और भय से मुक्ति के लिए महामृत्युंजय मंत्र जाप और यज्ञ।"}, {id: "s19", icon: "💧", name: "रुद्राभिषेक", description: "भगवान शिव को प्रसन्न करने और ग्रह शांति के लिए रुद्राभिषेक पूजा।"}, {id: "s20", icon: "🍼", name: "नामकरण संस्कार", description: "शिशु के शुभ भविष्य के लिए शास्त्रों के अनुसार नामकरण संस्कार।"}, {id: "s21", icon: "🎶", name: "संगीतमय सुंदरकांड पाठ", description: "संकटमोचन हनुमान जी की कृपा प्राप्त करने हेतु संगीतमय सुंदरकांड पाठ।"}, {id: "s22", icon: "📖", name: "महाविद्या पाठ", description: "दस महाविद्याओं की कृपा और आध्यात्मिक शक्ति के लिए विशेष पाठ।"}],
+            testimonials: [{name: "सुनीता शर्मा", photo: "https://placehold.co/100x100/C07A1E/FFFFFF?text=S", text: "पंडित जी ने हमारे घर में गृह प्रवेश की पूजा बहुत ही विधि-विधान से करवाई। उनका व्यवहार बहुत ही सरल और सौम्य है। हम उनकी सेवाओं से पूरी तरह संतुष्ट हैं।"}, {name: "रमेश कुमार", photo: "https://placehold.co/100x100/8C1C13/FFFFFF?text=R", text: "मैंने अपनी बेटी के विवाह के लिए ज्योतिष परामर्श लिया था। पंडित जी का मार्गदर्शन बहुत सटीक और सहायक था। मैं सभी को उनकी सलाह दूँगा।"}, {name: "अमित सिंह", photo: "https://placehold.co/100x100/2D2424/FFFFFF?text=A", text: "व्यापार में बहुत समस्या आ रही थी। पंडित जी के बताए उपायों से अब सब कुछ ठीक है। आपका बहुत-बहुत धन्यवाद।"}],
+            blogPosts: [
+                {
+                    category: "व्रत और त्योहार", 
+                    title: "दिवाली की पूजा घर पर कैसे करें?", 
+                    image: "https://i.postimg.cc/qqgvGvYq/IMG-20250815-WA0016.jpg text=Diwali",
+                    description: "दिवाली, प्रकाश का पर्व, अंधकार पर प्रकाश की विजय का प्रतीक है। इस दिन माँ लक्ष्मी और भगवान गणेश की पूजा करने से घर में सुख, समृद्धि और सौभाग्य का आगमन होता है।"
+                }, 
+                {
+                    category: "ज्योतिष ज्ञान", 
+                    title: "काल सर्प दोष के क्या लक्षण हैं?", 
+                    image: "https://i.postimg.cc/g2prCmLS/IMG-20250815-WA0018.jpg text=Jyotish",
+                    description: "जब कुंडली में सभी ग्रह राहु और केतु के बीच आ जाते हैं, तो काल सर्प दोष का निर्माण होता है। इसके कारण जीवन में अक्सर अप्रत्याशित बाधाएं, मानसिक अशांति और कार्यों में विलंब जैसी समस्याएं आती हैं।"
+                }, 
+                {
+                    category: "वास्तु शास्त्र", 
+                    title: "घर में सुख-शांति के लिए वास्तु टिप्स", 
+                    image: "https://i.postimg.cc/nrwC8D7q/IMG-20250815-WA0014.jpg text=Vastu",
+                    description: "वास्तु शास्त्र के प्रणेता देवशिल्पी भगवान विश्वकर्मा हैं। विश्वकर्मा ब्राह्मण उनके ज्ञान को पारंपरिक रूप से आगे बढ़ाते हैं। उनके अनुसार, घर का मुख्य द्वार पूर्व या उत्तर दिशा में और पूजा घर ईशान कोण में होना अत्यंत शुभ होता है। निर्माण के देवता भगवान विश्वकर्मा के सिद्धांतों के अनुसार घर में सकारात्मक ऊर्जा का संचार करें। जानें 5 सरल वास्तु टिप्स जो जीवन में सुख-समृद्धि ला सकते हैं। "
+                }
+            ],
+            contact: {phone: "+91 97734 19941", email: "panditishanshukla@gmail.com", address: "📌 04 POONA LINK ROAD 🛣️ VIJAY NAGAR KATEMNAWALI KALYAN EAST THANE MAHARASHTRA-421306📍 NIYAR BY BANK OF BARODA🏦,UTTAR PRADESH"},
+            socialLinks: [{platform: "email", link: "panditishanshukla@gmail.com", show: true}, {platform: "whatsapp", link: "https://whatsapp.com/channel/0029VaV5l2tEAKWLWonAbx3u", show: true}, {platform: "instagram", link: "https://www.instagram.com/panditishantshukla?igsh=MW9naHZzcWc2OTYwNw==", show: true}]
+        };
+        
+        // --- SECURE API CALL ---
+        async function callGeminiAPI(prompt) {
+            const apiUrl = '/api/gemini'; 
+              
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt: prompt })
+                });
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.error || 'Server error');
+                }
+                const result = await response.json();
+                return result.text;
+            } catch (error) {
+                console.error("API call failed:", error);
+                if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") {
+                    console.warn("Could not connect to the secure API gateway. This is expected in local development. The AI chat will not work.");
+                    return "AI ज्योतिषी से संपर्क नहीं हो पा रहा है। कृपया बाद में प्रयास करें।";
+                }
+                return `जानकारी प्राप्त करने में एक त्रुटि हुई: ${error.message}`;
+            }
+        }
+
+        // --- App Initialization ---
+        function initApp() {
+            const today = new Date();
+            const todayString = today.toISOString().split('T')[0];
+            document.getElementById('panchang-date-picker').value = todayString;
+            document.getElementById('festival-date-picker').value = todayString;
+            updatePanchangAndFestivalsForDate(today);
+            setupEventListeners();
+            renderStaticContent();
+            document.getElementById('loading-spinner').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('loading-spinner').style.display = 'none';
+                document.getElementById('app-root').style.display = 'block';
+            }, 500);
+        }
+
+        // --- Event Listeners Setup ---
+        function setupEventListeners() {
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    const sectionId = e.currentTarget.getAttribute('href');
+                    if (sectionId.startsWith('#')) {
+                        e.preventDefault();
+                        const targetSection = document.querySelector(sectionId);
+                        if (targetSection) targetSection.scrollIntoView({ behavior: 'smooth' });
+                    }
+                    document.getElementById('mobile-menu').classList.remove('show');
+                });
+            });
+            document.getElementById('mobile-menu-button').addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.toggle('show');
+            });
+            const panchangDatePicker = document.getElementById('panchang-date-picker');
+            const festivalDatePicker = document.getElementById('festival-date-picker');
+            const panchangTodayBtn = document.getElementById('panchang-today-btn');
+            const festivalTodayBtn = document.getElementById('festival-today-btn');
+            panchangDatePicker.addEventListener('change', (e) => updatePanchangAndFestivalsForDate(new Date(e.target.value)));
+            festivalDatePicker.addEventListener('change', (e) => updatePanchangAndFestivalsForDate(new Date(e.target.value)));
+            panchangTodayBtn.addEventListener('click', () => {
+                const today = new Date();
+                panchangDatePicker.value = today.toISOString().split('T')[0];
+                updatePanchangAndFestivalsForDate(today);
+            });
+            festivalTodayBtn.addEventListener('click', () => {
+                const today = new Date();
+                festivalDatePicker.value = today.toISOString().split('T')[0];
+                updatePanchangAndFestivalsForDate(today);
+            });
+            document.getElementById('mantra-accordion-container').addEventListener('click', (e) => {
+                const header = e.target.closest('.accordion-header');
+                if (header) header.parentElement.classList.toggle('active');
+            });
+            const lightbox = document.getElementById('lightbox');
+            document.getElementById('gallery-grid-container').addEventListener('click', (e) => {
+                if (e.target.tagName === 'IMG') {
+                    lightbox.classList.add('active');
+                    document.getElementById('lightbox-img').src = e.target.src;
+                }
+            });
+            lightbox.addEventListener('click', (e) => {
+                if (e.target.id !== 'lightbox-img') lightbox.classList.remove('active');
+            });
+        }
+
+        // --- Live Data Update ---
+        function updatePanchangAndFestivalsForDate(selectedDate) {
+            const date = new Date(selectedDate.valueOf() + selectedDate.getTimezoneOffset() * 60000);
+            const tithis = ["प्रतिपदा", "द्वितीया", "तृतीया", "चतुर्थी", "पंचमी", "षष्ठी", "सप्तमी", "अष्टमी", "नवमी", "दशमी", "एकादशी", "द्वादशी", "त्रयोदशी", "चतुर्दशी", "पूर्णिमा", "प्रतिपदा", "द्वितीया", "तृतीया", "चतुर्थी", "पंचमी", "षष्ठी", "सप्तमी", "अष्टमी", "नवमी", "दशमी", "एकादशी", "द्वादशी", "त्रयोदशी", "चतुर्दशी", "अमावस्या"];
+            const nakshatras = ["अश्विनी", "भरणी", "कृत्तिका", "रोहिणी", "मृगशीर्ष", "आर्द्रा", "पुनर्वसु", "पुष्य", "आश्लेषा", "मघा", "पूर्वाफाल्गुनी", "उत्तराफाल्गुनी", "हस्त", "चित्रा", "स्वाति", "विशाखा", "अनुराधा", "ज्येष्ठा", "मूल", "पूर्वाषाढ़ा", "उत्तराषाढ़ा", "श्रवण", "धनिष्ठा", "शतभिषा", "पूर्व भाद्रपद", "उत्तर भाद्रपद", "रेवती"];
+            const hindiMonths = ["चैत्र", "वैशाख", "ज्येष्ठ", "आषाढ़", "श्रावण", "भाद्रपद", "आश्विन", "कार्तिक", "मार्गशीर्ष", "पौष", "माघ", "फाल्गुन"];
+            const dayOfYear = Math.floor((date - new Date(date.getFullYear(), 0, 0)) / 864e5);
+            const tithiIndex = dayOfYear % 30, nakshatraIndex = dayOfYear % 27, paksha = tithiIndex < 15 ? "शुक्ल पक्ष" : "कृष्ण पक्ष";
+            const formatTime = (d) => d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true }).replace("AM", "सुबह").replace("PM", "शाम");
+            const sunrise = new Date(date); sunrise.setHours(5, 45);
+            const sunset = new Date(date); sunset.setHours(18, 45);
+            const rahuKaalStart = new Date(date); rahuKaalStart.setHours(15, 30);
+            const rahuKaalEnd = new Date(date); rahuKaalEnd.setHours(17, 0);
+            appData.panchang = { date: date.toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long' }), tithi: `${hindiMonths[Math.floor(dayOfYear / 30.44) % 12]}, ${paksha}, ${tithis[tithiIndex]}`, nakshatra: nakshatras[nakshatraIndex], sunrise: formatTime(sunrise), sunset: formatTime(sunset), rahuKaal: `${formatTime(rahuKaalStart)} - ${formatTime(rahuKaalEnd)}` };
+            date.setHours(0, 0, 0, 0);
+            appData.upcomingFestivals = appData.festivals.filter(f => new Date(f.date) >= date).slice(0, 6);
+            renderPanchang();
+            renderFestivals();
+        }
+        
+        // --- Rendering Functions ---
+        function renderPanchang() {
+            const p = appData.panchang;
+            document.getElementById('panchang-container').innerHTML = `<div class="panchang-item"><div class="label">📅 तारीख</div><div class="value">${p.date}</div></div><div class="panchang-item"><div class="label">📜 तिथि</div><div class="value">${p.tithi}</div></div><div class="panchang-item"><div class="label">⭐ नक्षत्र</div><div class="value">${p.nakshatra}</div></div><div class="panchang-item"><div class="label">🌅 सूर्योदय</div><div class="value">${p.sunrise}</div></div><div class="panchang-item"><div class="label">🌇 सूर्यास्त</div><div class="value">${p.sunset}</div></div><div class="panchang-item"><div class="label">👺 राहु काल</div><div class="value">${p.rahuKaal}</div></div>`;
+        }
+        function renderFestivals() {
+            const container = document.getElementById('festivals-container');
+            container.innerHTML = '';
+            if (appData.upcomingFestivals.length > 0) {
+                appData.upcomingFestivals.forEach(f => {
+                    const festivalDate = new Date(f.date);
+                    const displayDate = new Date(festivalDate.valueOf() + festivalDate.getTimezoneOffset() * 60000);
+                    const dateString = displayDate.toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+                    container.innerHTML += `<div class="festival-card"><div class="festival-date">${dateString}</div><h3 class="festival-name font-hindi">${f.name}</h3></div>`;
+                });
+            } else {
+                container.innerHTML = `<p style="text-align: center; grid-column: 1 / -1;">चुनी हुई तारीख के बाद कोई आगामी त्योहार नहीं मिला।</p>`;
+            }
+        }
+        function renderMantras() {
+            const container = document.getElementById('mantra-accordion-container');
+            container.innerHTML = '';
+            appData.mantras.forEach(mantra => {
+                container.innerHTML += `<div class="accordion-item"><div class="accordion-header font-hindi">${mantra.title}</div><div class="accordion-content"><p>${mantra.content}</p></div></div>`;
+            });
+        }
+        function renderGallery() {
+            const container = document.getElementById('gallery-grid-container');
+            container.innerHTML = '';
+            appData.galleryImages.forEach(image => {
+                container.innerHTML += `<div class="gallery-item"><img src="${image.src}" alt="${image.alt}" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/600x400/cccccc/FFFFFF?text=Image+Not+Found';"></div>`;
+            });
+        }
+        function renderFooter() {
+            const socialIconsContainer = document.querySelector('.social-icons');
+            if (!socialIconsContainer) return;
+            socialIconsContainer.innerHTML = '';
+            const iconMap = { 
+                email: { svg: `<svg class="social-icon-svg" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm0 2v.511l7.412 4.447a1 1 0 001.176 0L20 6.511V6H4zm0 12h16V8.269l-8 4.8-8-4.8V18z"/></svg>`, name: 'Email'},
+                whatsapp: { svg: `<svg class="social-icon-svg" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zM9.53 8.5c.22-.43.64-.7 1.09-.75.45-.05.82.11 1.1.22.28.11.45.28.62.45.17.17.3.37.41.58.11.21.17.43.17.66 0 .23-.06.45-.17.66l-.17.37c-.11.21-.28.41-.45.58-.17.17-.37.3-.58.41-.21.11-.43.17-.66.17-.23 0-.45-.06-.66-.17-.21-.11-.41-.28-.58-.45l-1.1 1.1c.21.21.45.39.7.54.25.15.52.28.8.39.28.11.58.17.88.17.3 0 .58-.06.85-.17.27-.11.52-.28.74-.48.22-.21.41-.45.58-.7.17-.25.3-.52.39-.8.1-.28.15-.58.15-.88 0-.3-.06-.58-.17-.85-.11-.27-.28-.52-.48-.74-.21-.22-.45-.41-.7-.58-.25-.17-.52-.3-.8-.39-.28-.1-.58-.15-.88-.15-.3 0-.58.06-.85.17-.27.11-.52.28-.74.48l1.1 1.1z"/></svg>`, name: 'WhatsApp Group'},
+                instagram: { svg: `<svg class="social-icon-svg" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2m-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 011.25 1.25A1.25 1.25 0 0117.25 8 1.25 1.25 0 0116 6.75a1.25 1.25 0 011.25-1.25M12 7a5 5 0 015 5 5 5 0 01-5 5 5 5 0 01-5-5 5 5 0 015-5m0 2a3 3 0 00-3 3 3 3 0 003 3 3 3 0 003-3 3 3 0 00-3-3z"/></svg>`, name: 'Instagram'}
+            };
+            appData.socialLinks.filter(l => l.show).forEach(l => {
+                let href = l.platform === 'email' ? `mailto:${l.link}` : l.link;
+                const iconData = iconMap[l.platform];
+                if (iconData) {
+                    socialIconsContainer.innerHTML += `
+                        <a href="${href}" target="_blank" title="${iconData.name}">
+                            ${iconData.svg}
+                            <span class="social-icon-name">${iconData.name}</span>
+                        </a>`;
+                }
+            });
+        }
+        function renderStaticContent() {
+            const heroSection = document.getElementById('hero-section');
+            if (heroSection) {
+                if (appData.heroImages.length > 0) {
+                    let i = 0;
+                    heroSection.style.backgroundImage = `url('${appData.heroImages[0]}')`;
+                    setInterval(() => { i = (i + 1) % appData.heroImages.length; heroSection.style.backgroundImage = `url('${appData.heroImages[i]}')`; }, 5000);
+                }
+                heroSection.innerHTML = `<div class="hero-overlay"><div class="container hero-content"><h1 class="font-hindi">परंपरा और विश्वास के साथ वैदिक अनुष्ठान</h1><p>विवाह संस्कार, गृह प्रवेश, वास्तु शांति, एवं ज्योतिष परामर्श के लिए विश्वसनीय सेवाएं।</p><a href="https://wa.me/919773419941" target="_blank" class="btn btn-primary">सेवा बुक करें</a></div></div>`;
+            }
+            const servicesGrid = document.querySelector('.services-grid');
+            if (servicesGrid) {
+                servicesGrid.innerHTML = '';
+                appData.services.forEach(s => {
+                    servicesGrid.innerHTML += `<div class="card service-card"><div class="card-content"><div class="service-icon">${s.icon}</div><h3 class="font-hindi">${s.name}</h3><p>${s.description}</p><div class="card-buttons"><button class="btn gemini-btn" data-service-name="${s.name}">विधि जानें ✨</button><a href="https://wa.me/919773419941?text=नमस्ते,%20मुझे%20'${s.name}'%20सेवा%20के%20बारे%20में%20जानकारी%20चाहिए।" target="_blank" class="btn btn-primary">संपर्क करें</a></div></div></div>`;
+                });
+            }
+            const testimonialsGrid = document.querySelector('.testimonials-grid');
+            if (testimonialsGrid) {
+                testimonialsGrid.innerHTML = '';
+                appData.testimonials.forEach(t => {
+                    testimonialsGrid.innerHTML += `<div class="card testimonial-card"><div class="card-content"><p class="testimonial-text">"${t.text}"</p><div class="testimonial-author"><img src="${t.photo}" alt="${t.name}" onerror="this.onerror=null;this.src='https://placehold.co/100x100/cccccc/FFFFFF?text=Image+Not+Found';"><span class="testimonial-author-name">${t.name}</span></div></div></div>`;
+                });
+            }
+            const blogGrid = document.querySelector('.blog-grid');
+            if (blogGrid) {
+                blogGrid.innerHTML = '';
+                appData.blogPosts.forEach(post => {
+                    blogGrid.innerHTML += `
+                    <div class="card blog-card">
+                        <img src="${post.image}" alt="${post.title}" onerror="this.onerror=null;this.src='https://placehold.co/600x400/cccccc/FFFFFF?text=Image+Not+Found';">
+                        <div class="card-content">
+                            <p class="blog-category">${post.category}</p>
+                            <h3 class="blog-title">${post.title}</h3>
+                            <p class="blog-description">${post.description || ''}</p>
+                            <a href="#" style="color: var(--primary-color); text-decoration: none; margin-top: 1rem; display: inline-block;">और पढ़ें...</a>
+                        </div>
+                    </div>`;
+                });
+            }
+            const achievementSection = document.getElementById('achievements');
+            if (achievementSection) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            document.querySelectorAll('.achievement-number').forEach(counter => {
+                                const update = () => { const target = +counter.dataset.target, count = +counter.innerText, inc = target / 100; if (count < target) { counter.innerText = Math.ceil(count + inc); setTimeout(update, 10); } else { counter.innerText = target; } };
+                                update();
+                            });
+                            observer.unobserve(achievementSection);
+                        }
+                    });
+                }, { threshold: 0.5 });
+                observer.observe(achievementSection);
+            }
+            const contactDetailsGrid = document.querySelector('.contact-details-grid');
+            if (contactDetailsGrid) {
+                contactDetailsGrid.innerHTML = `<div class="contact-detail-item"><div class="contact-detail-icon">📍</div><h3 class="font-hindi">हमारा पता</h3><p>${appData.contact.address || ''}</p></div><div class="contact-detail-item"><div class="contact-detail-icon">✉️</div><h3 class="font-hindi">ईमेल</h3><p><a href="mailto:${appData.contact.email}" style="color: inherit; text-decoration: none;">${appData.contact.email || ''}</a></p></div><div class="contact-detail-item"><div class="contact-detail-icon">📞</div><h3 class="font-hindi">फोन/व्हाट्सएप</h3><p><a href="tel:${appData.contact.phone}" style="color: inherit; text-decoration: none;">${appData.contact.phone || ''}</a></p></div>`;
+            }
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+            }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+            revealElements.forEach(el => revealObserver.observe(el));
+            renderMantras();
+            renderGallery();
+            setupGeminiModal();
+            setupAstrologerChat();
+            renderFooter();
+        }
+        function setupGeminiModal() {
+            const modal = document.getElementById('gemini-modal');
+            const closeBtn = modal.querySelector('.close-btn');
+            const modalTitle = document.getElementById('modal-title');
+            const responseContainer = document.getElementById('gemini-response');
+            closeBtn.onclick = () => { modal.style.display = "none"; };
+            window.onclick = (event) => { if (event.target == modal) modal.style.display = "none"; };
+            document.body.addEventListener('click', async (e) => {
+                if (e.target.classList.contains('gemini-btn')) {
+                    const serviceName = e.target.dataset.serviceName;
+                    if (serviceName) {
+                        modalTitle.textContent = `${serviceName} - पूजा विधि`;
+                        modal.style.display = 'block';
+                        responseContainer.innerHTML = '<div class="spinner"></div>';
+                        const prompt = `एक भारतीय पंडित के रूप में, "${serviceName}" पूजा की सरल विधि स्टेप-बाय-स्टेप में बताएं। इसमें लगने वाली मुख्य सामग्री की एक छोटी सूची भी दें। जवाब हिंदी में दें।`;
+                        const result = await callGeminiAPI(prompt);
+                        responseContainer.innerHTML = result;
+                    }
+                }
+            });
+        }
+        function setupAstrologerChat() {
+            const chatModal = document.getElementById('chat-modal');
+            const openBtns = [document.getElementById('ai-astrologer-btn'), document.getElementById('ai-astrologer-btn-mobile'), document.getElementById('floating-chat-btn')];
+            const closeBtn = chatModal.querySelector('.close-btn');
+            const sendBtn = document.getElementById('chat-send-btn');
+            const chatInput = document.getElementById('chat-input');
+            const chatHistory = document.getElementById('chat-history');
+            const openChat = () => chatModal.style.display = 'block';
+            const closeChat = () => chatModal.style.display = 'none';
+            openBtns.forEach(btn => btn.addEventListener('click', openChat));
+            closeBtn.onclick = closeChat;
+            window.onclick = (event) => { if (event.target == chatModal) closeChat(); };
+            sendBtn.onclick = handleChatSend;
+            chatInput.onkeyup = (event) => { if (event.key === 'Enter') handleChatSend(); };
+            async function handleChatSend() {
+                const userQuestion = chatInput.value.trim();
+                if (!userQuestion) return;
+                appendMessage(userQuestion, 'user');
+                chatInput.value = '';
+                chatInput.disabled = true;
+                sendBtn.disabled = true;
+                appendMessage('<div class="spinner"></div>', 'ai');
+                const servicesList = appData.services.map(s => s.name).join(', ');
+                const prompt = `आप एक अनुभवी और सहायक पंडित जी के AI सहायक और ज्योतिषी हैं। आपका काम उपयोगकर्ता के सवालों का ज्योतिष, वास्तु और हिंदू धर्मग्रंथों के आधार पर विनम्रतापूर्वक और विस्तृत समाधान देना है। **पहला काम:** उपयोगकर्ता के प्रश्न का उत्तर दें। **दूसरा काम:** उत्तर देने के बाद, यदि उपयोगकर्ता की समस्या हमारी किसी भी सेवा से संबंधित है, तो विनम्रतापूर्वक बताएं कि "इस समस्या के पूर्ण समाधान के लिए हमारे विशेषज्ञ ज्योतिषी पण्डित इशांत शुक्ला जी द्वारा एक विस्तृत पूजा या परामर्श सहायक हो सकता है।" नीचे दी गई सूची में से संबंधित सेवा का उल्लेख करें। **हमारी सेवाएँ:** ${servicesList} **अंत में:** बातचीत को व्हाट्सएप पर विस्तृत परामर्श के लिए संपर्क करने के लिए प्रोत्साहित करके समाप्त करें। उपयोगकर्ता का प्रश्न है: "${userQuestion}"`;
+                const aiResponse = await callGeminiAPI(prompt);
+                const lastMessage = chatHistory.querySelector('.ai-message:last-child');
+                if (lastMessage) lastMessage.innerHTML = aiResponse;
+                chatHistory.scrollTop = chatHistory.scrollHeight;
+                chatInput.disabled = false;
+                sendBtn.disabled = false;
+                chatInput.focus();
+            }
+            function appendMessage(content, type) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `chat-message ${type}-message`;
+                messageDiv.innerHTML = content;
+                chatHistory.appendChild(messageDiv);
+                chatHistory.scrollTop = chatHistory.scrollHeight;
+            }
+            appendMessage("नमस्ते! मैं आपका AI ज्योतिषी सहायक हूँ। आप ज्योतिष, वास्तु या किसी भी धार्मिक विषय पर अपना प्रश्न पूछ सकते हैं।", "ai");
+        }
+        initApp();
+    });
+    </script>
+</body>
+</html>
